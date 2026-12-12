@@ -18,18 +18,12 @@ jobs:
       contents: write
 
     steps:
-
-      # Isometric Calendar
       - name: Generate Isometric Calendar
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-
           filename: github-metrics.svg
-
           base: ""
-
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
-
+          plugin_isocalendar_duration: full-year
           config_display: regular
