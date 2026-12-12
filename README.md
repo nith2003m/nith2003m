@@ -1,8 +1,9 @@
 ## Hi there 👋
 
-### 📊 GitHub Activity
+### 📊 Isometric GitHub Contributions
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Isometric Calendar" width="60%">
+  <img src="./github-metrics.svg" alt="Nithish's GitHub isometric contribution calendar" width="100%">
 </p>
 
+<!-- Calendar generated automatically with lowlighter/metrics isocalendar plugin. -->
