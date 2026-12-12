@@ -308,7 +308,7 @@ h5 {{ font-size: 19px; line-height: 1.3; font-weight: 700; margin: 0 0 6px 0; co
 .streak-count small {{ font-size: 16px; font-weight: 700; }}
 .streak-label {{ display: block; color: #f0f6fc; font-size: 15px; line-height: 1.5; font-weight: 700; }}
 .streak-dates {{ display: block; color: #8b949e; font-size: 12px; line-height: 1.4; font-weight: 500; white-space: nowrap; }}
-#credit {{ position: absolute; right: 18px; bottom: 12px; color: #ffffff; font-size: 16px; font-weight: 600; z-index: 2; }}
+#credit {{ position: absolute; right: 18px; bottom: 12px; color: #c9d1d9; font-size: 16px; font-weight: 600; z-index: 2; }}
 </style>
 </head>
 <body>
