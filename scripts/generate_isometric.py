@@ -287,28 +287,28 @@ body {{ color: #c9d1d9; font-family: 'Montserrat', Arial, sans-serif; }}
 #frame {{ position: relative; width: 1000px; height: 600px; overflow: hidden; background: #0d1117; }}
 #isometric-canvas {{ position: absolute; inset: 0; width: 1000px; height: 600px; display: block; }}
 #topbar {{ position: absolute; z-index: 3; left: 20px; right: 20px; top: 14px; display: flex; align-items: center; justify-content: space-between; }}
-#year-title {{ font-size: 17px; line-height: 1.3; font-weight: 700; color: #f0f6fc; letter-spacing: -.3px; }}
+#year-title {{ font-size: 19px; line-height: 1.3; font-weight: 700; color: #f0f6fc; letter-spacing: -.3px; }}
 #nav {{ display: flex; align-items: center; gap: 4px; }}
-.view {{ height: 24px; min-width: 29px; display: inline-flex; align-items: center; justify-content: center; padding: 0 7px; border: 1px solid #30363d; border-radius: 6px; background: #161b22; color: #c9d1d9; font-size: 9px; font-weight: 700; }}
+.view {{ height: 24px; min-width: 29px; display: inline-flex; align-items: center; justify-content: center; padding: 0 7px; border: 1px solid #30363d; border-radius: 6px; background: #161b22; color: #c9d1d9; font-size: 10px; font-weight: 700; }}
 .view.selected {{ background: #30363d; border-color: #8b949e; color: #ffffff; }}
-.year {{ height: 27px; min-width: 64px; margin-left: 10px; padding: 0 13px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; background: #1f6feb; color: #ffffff; font-size: 10px; font-weight: 700; }}
+.year {{ height: 27px; min-width: 64px; margin-left: 10px; padding: 0 13px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; background: #1f6feb; color: #ffffff; font-size: 11px; font-weight: 700; }}
 #contributions {{ position: absolute; top: 62px; right: 18px; z-index: 2; width: 390px; color: #c9d1d9; }}
-h5 {{ font-size: 15px; line-height: 1.3; font-weight: 700; margin: 0 0 6px 0; color: #c9d1d9; }}
+h5 {{ font-size: 16px; line-height: 1.3; font-weight: 700; margin: 0 0 6px 0; color: #c9d1d9; }}
 .stats-card {{ display: flex; justify-content: space-between; border: 1px solid #30363d; border-radius: 8px; background: rgba(13,17,23,.96); padding: 6px 7px 4px; }}
 .stat {{ flex: 1; min-width: 0; padding: 4px 6px 3px; }}
-.stat-number {{ display: block; color: #39d353; font-size: 27px; line-height: 1.12; font-weight: 800; letter-spacing: -.8px; white-space: nowrap; }}
-.stat-label {{ display: block; color: #f0f6fc; font-size: 10px; line-height: 1.4; font-weight: 700; }}
-.stat-date {{ display: block; color: #8b949e; font-size: 8px; line-height: 1.35; font-weight: 500; white-space: nowrap; }}
-.average {{ text-align: right; font-size: 10px; color: #c9d1d9; margin: 5px 8px 0 0; font-weight: 500; }}
+.stat-number {{ display: block; color: #39d353; font-size: 29px; line-height: 1.12; font-weight: 800; letter-spacing: -.8px; white-space: nowrap; }}
+.stat-label {{ display: block; color: #f0f6fc; font-size: 11px; line-height: 1.4; font-weight: 700; }}
+.stat-date {{ display: block; color: #8b949e; font-size: 9px; line-height: 1.35; font-weight: 500; white-space: nowrap; }}
+.average {{ text-align: right; font-size: 11px; color: #c9d1d9; margin: 5px 8px 0 0; font-weight: 500; }}
 .average strong {{ color: #39d353; font-weight: 800; }}
 #streaks {{ position: absolute; bottom: 18px; left: 18px; z-index: 2; width: 342px; color: #c9d1d9; }}
 .streaks-card {{ display: flex; border: 1px solid #30363d; border-radius: 8px; background: rgba(13,17,23,.96); padding: 6px 7px; }}
 .streak {{ flex: 1; min-width: 0; padding: 4px 7px 3px; }}
-.streak-count {{ display: block; color: #39d353; font-size: 25px; line-height: 1.1; font-weight: 800; }}
-.streak-count small {{ font-size: 11px; font-weight: 700; }}
-.streak-label {{ display: block; color: #f0f6fc; font-size: 10px; line-height: 1.5; font-weight: 700; }}
-.streak-dates {{ display: block; color: #8b949e; font-size: 8px; line-height: 1.4; font-weight: 500; white-space: nowrap; }}
-#credit {{ position: absolute; right: 18px; bottom: 12px; color: #8b949e; font-size: 9px; font-weight: 600; z-index: 2; }}
+.streak-count {{ display: block; color: #39d353; font-size: 27px; line-height: 1.1; font-weight: 800; }}
+.streak-count small {{ font-size: 12px; font-weight: 700; }}
+.streak-label {{ display: block; color: #f0f6fc; font-size: 11px; line-height: 1.5; font-weight: 700; }}
+.streak-dates {{ display: block; color: #8b949e; font-size: 9px; line-height: 1.4; font-weight: 500; white-space: nowrap; }}
+#credit {{ position: absolute; right: 18px; bottom: 12px; color: #8b949e; font-size: 10px; font-weight: 600; z-index: 2; }}
 </style>
 </head>
 <body>
@@ -416,7 +416,7 @@ def render_png(weeks: list[list[Day]], days: list[Day], stats: dict[str, Any], o
         page.add_script_tag(path=str(OBELISK_JS))
         page.evaluate(draw_js, payload)
         try:
-            page.evaluate("async () => { await Promise.all([document.fonts.load('800 27px Montserrat'), document.fonts.load('700 15px Montserrat'), document.fonts.load('500 10px Montserrat')]); await document.fonts.ready; }")
+            page.evaluate("async () => { await Promise.all([document.fonts.load('800 29px Montserrat'), document.fonts.load('700 16px Montserrat'), document.fonts.load('500 11px Montserrat')]); await document.fonts.ready; }")
         except Exception:
             pass
         page.screenshot(path=str(out_path), type="png", full_page=False)
