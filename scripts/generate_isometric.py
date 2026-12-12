@@ -297,18 +297,18 @@ h5 {{ font-size: 19px; line-height: 1.3; font-weight: 700; margin: 0 0 6px 0; co
 .stats-card {{ display: flex; justify-content: space-between; border: 1px solid #30363d; border-radius: 8px; background: rgba(13,17,23,.96); padding: 6px 7px 4px; }}
 .stat {{ flex: 1; min-width: 0; padding: 4px 6px 3px; }}
 .stat-number {{ display: block; color: #39d353; font-size: 34px; line-height: 1.12; font-weight: 800; letter-spacing: -.8px; white-space: nowrap; }}
-.stat-label {{ display: block; color: #f0f6fc; font-size: 13px; line-height: 1.4; font-weight: 700; }}
-.stat-date {{ display: block; color: #8b949e; font-size: 10px; line-height: 1.35; font-weight: 500; white-space: nowrap; }}
-.average {{ text-align: right; font-size: 13px; color: #c9d1d9; margin: 5px 8px 0 0; font-weight: 500; }}
+.stat-label {{ display: block; color: #f0f6fc; font-size: 15px; line-height: 1.4; font-weight: 700; }}
+.stat-date {{ display: block; color: #8b949e; font-size: 12px; line-height: 1.35; font-weight: 500; white-space: nowrap; }}
+.average {{ text-align: right; font-size: 15px; color: #c9d1d9; margin: 5px 8px 0 0; font-weight: 500; }}
 .average strong {{ color: #39d353; font-weight: 800; }}
 #streaks {{ position: absolute; bottom: 18px; left: 18px; z-index: 2; width: 342px; color: #c9d1d9; }}
 .streaks-card {{ display: flex; border: 1px solid #30363d; border-radius: 8px; background: rgba(13,17,23,.96); padding: 6px 7px; }}
 .streak {{ flex: 1; min-width: 0; padding: 4px 7px 3px; }}
 .streak-count {{ display: block; color: #39d353; font-size: 32px; line-height: 1.1; font-weight: 800; }}
-.streak-count small {{ font-size: 14px; font-weight: 700; }}
-.streak-label {{ display: block; color: #f0f6fc; font-size: 13px; line-height: 1.5; font-weight: 700; }}
-.streak-dates {{ display: block; color: #8b949e; font-size: 10px; line-height: 1.4; font-weight: 500; white-space: nowrap; }}
-#credit {{ position: absolute; right: 18px; bottom: 12px; color: #8b949e; font-size: 11px; font-weight: 600; z-index: 2; }}
+.streak-count small {{ font-size: 16px; font-weight: 700; }}
+.streak-label {{ display: block; color: #f0f6fc; font-size: 15px; line-height: 1.5; font-weight: 700; }}
+.streak-dates {{ display: block; color: #8b949e; font-size: 12px; line-height: 1.4; font-weight: 500; white-space: nowrap; }}
+#credit {{ position: absolute; right: 18px; bottom: 12px; color: #8b949e; font-size: 16px; font-weight: 600; z-index: 2; }}
 </style>
 </head>
 <body>
@@ -412,7 +412,7 @@ def render_png(weeks: list[list[Day]], days: list[Day], stats: dict[str, Any], o
         page.add_script_tag(path=str(OBELISK_JS))
         page.evaluate(draw_js, payload)
         try:
-            page.evaluate("async () => { await Promise.all([document.fonts.load('800 34px Montserrat'), document.fonts.load('700 19px Montserrat'), document.fonts.load('500 13px Montserrat')]); await document.fonts.ready; }")
+            page.evaluate("async () => { await Promise.all([document.fonts.load('800 34px Montserrat'), document.fonts.load('700 19px Montserrat'), document.fonts.load('700 16px Montserrat'), document.fonts.load('500 15px Montserrat')]); await document.fonts.ready; }")
         except Exception:
             pass
         page.screenshot(path=str(out_path), type="png", full_page=False)
