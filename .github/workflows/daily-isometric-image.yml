@@ -2,7 +2,8 @@ name: Daily Isometric Contributions Image
 
 on:
   schedule:
-    # Every 12 hours: 05:30 and 17:30 IST\n    - cron: "0 */12 * * *"
+    # Every 12 hours: 05:30 and 17:30 IST
+    - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
     branches:
